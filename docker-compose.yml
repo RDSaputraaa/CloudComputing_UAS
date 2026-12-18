@@ -9,8 +9,8 @@ services:
       target: dev
     environment:
       VOTE_TITLE: ${VOTE_TITLE:-Cats vs Dogs!}
-      OPTION_A: ${OPTION_A:-Dog}
-      OPTION_B: ${OPTION_B:-Cat}
+      OPTION_A: ${OPTION_A:-Cat}
+      OPTION_B: ${OPTION_B:-Dog}
       REDIS_HOST: ${REDIS_HOST:-redis}
       REDIS_PORT: ${REDIS_PORT:-6379}
       REDIS_DB: ${REDIS_DB:-0}
