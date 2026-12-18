@@ -8,9 +8,9 @@ from flask import Flask, g, jsonify, make_response, render_template, request
 from redis import Redis
 from redis.exceptions import RedisError
 
-VOTE_TITLE = os.getenv("VOTE_TITLE", "Cloud Computing Poll")
-OPTION_A = os.getenv("OPTION_A", "Kubernetes")
-OPTION_B = os.getenv("OPTION_B", "Docker Swarm")
+VOTE_TITLE = os.getenv("VOTE_TITLE", "Cats vs Dogs!")
+OPTION_A = os.getenv("OPTION_A", "Dog")
+OPTION_B = os.getenv("OPTION_B", "Cat")
 REDIS_HOST = os.getenv("REDIS_HOST", "redis")
 REDIS_PORT = int(os.getenv("REDIS_PORT", "6379"))
 REDIS_DB = int(os.getenv("REDIS_DB", "0"))

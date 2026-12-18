@@ -8,9 +8,9 @@ services:
       context: ./vote
       target: dev
     environment:
-      VOTE_TITLE: ${VOTE_TITLE:-Cloud Computing Poll}
-      OPTION_A: ${OPTION_A:-Kubernetes}
-      OPTION_B: ${OPTION_B:-Docker Swarm}
+      VOTE_TITLE: ${VOTE_TITLE:-Cats vs Dogs!}
+      OPTION_A: ${OPTION_A:-Dog}
+      OPTION_B: ${OPTION_B:-Cat}
       REDIS_HOST: ${REDIS_HOST:-redis}
       REDIS_PORT: ${REDIS_PORT:-6379}
       REDIS_DB: ${REDIS_DB:-0}
@@ -41,7 +41,7 @@ services:
     volumes:
       - ./result:/usr/local/app
     ports:
-      - "8081:80"
+      - "8082:80"
       - "127.0.0.1:9229:9229"
     networks:
       - front-tier
